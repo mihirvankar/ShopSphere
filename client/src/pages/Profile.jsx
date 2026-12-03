@@ -1,14 +1,13 @@
-
-import { useState } from "react"
+import { useState } from "react";
 
 function Profile() {
-  const [name, setName] = useState("Mihir")
-  const [email, setEmail] = useState("mihir@example.com")
-  const [message, setMessage] = useState("")
+  const [name, setName] = useState("Mihir");
+  const [email, setEmail] = useState("mihir@example.com");
+  const [message, setMessage] = useState("");
 
   function handleSubmit(event) {
-    event.preventDefault()
-    setMessage("Profile updated successfully!")
+    event.preventDefault();
+    setMessage("Profile updated successfully!");
   }
 
   return (
@@ -60,13 +59,11 @@ function Profile() {
             Save Changes
           </button>
 
-          {message && (
-            <p className="font-medium text-green-600">{message}</p>
-          )}
+          {message && <p className="font-medium text-green-600">{message}</p>}
         </form>
       </div>
     </div>
-  )
+  );
 }
 
-export default Profile
+export default Profile;
