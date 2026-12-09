@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Allow shared VS Code run configs
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
